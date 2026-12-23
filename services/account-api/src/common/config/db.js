@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 const connectDB = async () => {
-  const connString = process.env.CONNECTION || "mongodb://localhost:27017/cloudbase";
+  const connString = process.env.MONGO_CONNECTION || "mongodb://localhost:27017/cloudbase";
   try {
     mongoose.set('autoIndex', false);
     const conn = await mongoose.connect(connString);
